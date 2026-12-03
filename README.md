@@ -19,6 +19,7 @@ Only **23.9% of loan applications were approved** in the dataset, revealing the 
 <img width="470" height="263" alt="image" src="https://github.com/user-attachments/assets/5a672ca5-bb5b-49f2-9b1a-9cde6c2ce817" />
 
 **Tools & Technologies:** Python · SQL · Pandas · Scikit-learn · Power BI
+
 [View Repository](https://github.com/anilaiftikhar/Loan-Approval-Prediction)
 
 *Dataset Note: This project uses synthetic data.*
@@ -32,9 +33,11 @@ I analyzed historical sales data from **1,115 stores** using Python to understan
 
 ### Key Findings & Results
 The model achieved a validation MAE of **1,043.46**, compared with approximately **2,687** for the mean baseline, reducing prediction error by around **61%**. This demonstrates how historical sales patterns and store information can support more informed sales forecasting and planning.
-[View Repository](https://github.com/anilaiftikhar/store-sales-prediction)
+
 ### Tools & Technologies
 **Python** · **Pandas** · **NumPy** · **Matplotlib** · **Seaborn** · **Scikit-learn** · **Machine Learning** · **Regression**
+
+[View Repository](https://github.com/anilaiftikhar/store-sales-prediction)
 
 *Note: Results are based on validation data, not the final Kaggle test dataset.*
 
@@ -52,9 +55,10 @@ The analysis revealed that **Technology was the strongest-performing category in
 ### Excel Dashboard
 
 <img width="608" height="433" alt="image" src="https://github.com/user-attachments/assets/68175b38-aaf7-47b7-ae85-eb3546d18cff" />
-[View Repository](https://github.com/anilaiftikhar/retail-sales-performance-analysis-excel)
 ### Tools & Technologies
 **Microsoft Excel 2016** · **Data Cleaning** · **Excel Formulas** · **PivotTables** · **PivotCharts** · **Conditional Formatting** · **Dashboard Development**
+
+[View Repository](https://github.com/anilaiftikhar/retail-sales-performance-analysis-excel)
 
 
 ## 👥 Project 4: Customer Churn Prediction
@@ -67,10 +71,12 @@ I analyzed customer data using **Python** to explore customer behavior and ident
 
 ### Key Findings & Results
 The analysis highlighted customer behaviors associated with churn, including payment delays, support calls, contract length, and usage patterns. The classification model achieved a **0.9728 ROC-AUC score** on validation data, demonstrating a strong ability to distinguish between customers who churn and those who stay.
-[View Repository](https://github.com/anilaiftikhar/customer_churn_analysis)
 
 ### Tools & Technologies
 **Python** · **Pandas** · **NumPy** · **Matplotlib** · **Seaborn** · **Scikit-learn** · **Machine Learning** · **Classification**
+
+[View Repository](https://github.com/anilaiftikhar/customer_churn_analysis)
+
 
 *Note: Model performance is based on validation data.*
 
